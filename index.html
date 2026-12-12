@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aditi Chauhan</title>
+<meta name="claude:search" content="A one-page developer portfolio for a computer science student who builds AI agents. It shows a voice agent call card, key results, internship experience, filterable project cards with GitHub links, skills, achievements and contact links. Light stone and brick red design with a dark mode; also called a personal website or resume site.">
+<meta name="description" content="Aditi Chauhan builds AI agents: multilingual voice agents, defences for agent memory and explainable root-cause tools. Final-year CS at Siddaganga Institute of Technology, former SWE intern at HSBC Technology.">
+<meta property="og:title" content="Aditi Chauhan · AI agents, voice AI and agent security">
+<meta property="og:description" content="Final-year CS student who builds AI agents that hold up in the real world.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8371e'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EAC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#14110f,#efebe6);--soft:light-dark(#4d4843,#b5ada5);--panel:light-dark(#fff,#221f1c);--line:light-dark(#cfc9c1,#3a3531);--brick:light-dark(#c8371e,#ff6a4d);--brickbg:light-dark(#c8371e,#b8321b);--dark:light-dark(#14110f,#0e0c0b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:28px}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 12px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0;border-top:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px;border-radius:6px}
+/* nav */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:20px;height:64px}
+.logo{font-weight:800;text-decoration:none;font-size:18px;margin-right:auto;display:flex;gap:10px;align-items:center}
+.logo b{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--brickbg);color:#fff;font-size:14px}
+nav .links{display:flex;gap:22px}
+nav .links a{text-decoration:none;color:var(--soft);font-weight:500}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);background:transparent;color:var(--ink);font-size:16px;cursor:pointer;font-family:inherit}
+.btn.main{background:var(--brickbg);border-color:var(--brickbg);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+@media(max-width:760px){nav .links{display:none}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(40px,6vw,80px) 0 clamp(48px,7vw,88px)}
+.hero h1{font-size:clamp(40px,6.4vw,76px);line-height:1.02}
+.hero .role{font-size:clamp(20px,2.3vw,26px);font-weight:500;margin:18px 0 14px;max-width:30ch}
+.hero .role em{font-style:normal;color:var(--brick);font-weight:700}
+.hero .meta{color:var(--soft);max-width:56ch}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;background:var(--panel);border:1px solid var(--line);padding:7px 14px;border-radius:999px;margin-bottom:22px}
+.status i{width:9px;height:9px;border-radius:50%;background:#2f9e44}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+/* call card */
+.call{background:var(--dark);color:#f3efe9;border-radius:24px;padding:22px;box-shadow:0 30px 60px -30px rgba(20,17,15,.55)}
+.call .top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:#b9b1a8}
+.call .top b{color:#fff;font-size:16px}
+.live{display:flex;align-items:center;gap:7px}.live i{width:8px;height:8px;border-radius:50%;background:#ff6a4d;animation:blink 1.4s infinite}
+.wave{display:flex;gap:4px;align-items:center;height:44px;margin:16px 0 14px}
+.wave span{flex:1;background:#ff6a4d;border-radius:3px;height:30%;animation:w 1.1s ease-in-out infinite}
+.bub{background:#2b2622;border-radius:16px 16px 16px 4px;padding:11px 14px;margin:8px 0;max-width:88%;font-size:15px}
+.bub.me{background:#3a2a24;margin-left:auto;border-radius:16px 16px 4px 16px}
+.bub small{display:block;color:#a69d93;font-size:13px;margin-bottom:2px}
+.langs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.langs span{font-size:13px;border:1px solid #4a423c;border-radius:999px;padding:3px 10px;color:#d8d0c7}
+.langs span.on{background:#ff6a4d;border-color:#ff6a4d;color:#14110f;font-weight:700}
+.addr{background:#f3efe9;color:#14110f;border-radius:16px;padding:16px;margin-top:6px}
+.addr small{color:#6b635c;font-size:13px;font-weight:600}
+.addr p{margin:4px 0;font-weight:700;font-size:17px}
+.addr .fix{color:#c8371e;font-weight:700}
+.cap{font-size:13px;color:#a69d93;margin-top:12px}
+@keyframes w{50%{height:100%}}@keyframes blink{50%{opacity:.3}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}.btn:hover{transform:none}}
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--brickbg);color:#fff}
+.figs div{padding:26px clamp(16px,2.4vw,32px);border-right:1px solid rgba(255,255,255,.25)}
+.figs div:last-child{border:0}
+.figs b{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1}
+.figs span{display:block;margin-top:8px;font-size:15px;opacity:.95}
+@media(max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(2){border-right:0}.figs div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.25)}}
+/* about + experience */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px)}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.lead{font-size:clamp(19px,2vw,22px);line-height:1.5}
+.job{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px)}
+.job .head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin-bottom:14px}
+.job .head span{color:var(--soft)}
+ul.dots{margin:0;padding-left:20px}ul.dots li{margin:8px 0}ul.dots li::marker{color:var(--brick)}
+.edu{margin-top:22px;display:grid;gap:10px}
+.edu div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:10px}
+.edu span{color:var(--soft)}
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:-8px 0 28px}
+.filters button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px/1 inherit;font-family:inherit;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.card.big{grid-column:span 2}
+@media(max-width:760px){.card.big{grid-column:auto}}
+.card .tag{font-size:13px;font-weight:700;color:var(--brick);margin-bottom:8px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--soft)}
+.result{background:color-mix(in srgb,var(--brick) 10%,var(--panel));border-left:3px solid var(--brick);padding:10px 14px;border-radius:0 10px 10px 0;margin:4px 0 14px;font-size:15.5px;color:var(--ink)}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 14px;padding-top:6px}
+.stack span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--soft)}
+.card .go{font-weight:700;text-decoration:none;color:var(--brick);display:inline-flex;min-height:32px;align-items:center}
+.card .go:hover{text-decoration:underline}
+.card .note{font-size:14px;color:var(--soft)}
+.more{margin-top:40px}
+.more h3{margin-bottom:14px}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
+.mini a{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.mini a:hover{border-color:var(--brick)}
+.mini b{display:block}.mini span{font-size:14px;color:var(--soft)}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:20px}
+.skills div{border-top:3px solid var(--ink);padding-top:14px}
+.skills h3{font-size:18px;margin-bottom:10px}
+.skills p{color:var(--soft);font-size:15.5px}
+/* achievements */
+.wins{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:20px}
+.win{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+.win b{display:block;font-size:19px;margin-bottom:6px}
+.win span{color:var(--soft);font-size:15.5px}
+.win.hot{background:var(--dark);color:#f3efe9;border-color:var(--dark)}
+.win.hot b{font-size:30px;color:#ff6a4d}.win.hot span{color:#cfc6bd}
+/* contact */
+.contact{background:var(--dark);color:#f3efe9;border:0}
+.contact h2{color:#fff}
+.contact .lead{color:#cfc6bd;max-width:52ch}
+.contact .btn{border-color:#f3efe9;color:#f3efe9}
+.contact .btn.main{color:#fff;border-color:#c8371e;background:#c8371e}
+.contact .cta{margin-top:30px}
+.contact .plain{margin-top:24px;color:#a69d93;font-size:15px}
+footer{background:var(--dark);color:#a69d93;font-size:14px;padding:0 0 32px}
+footer .wrap{border-top:1px solid #322c28;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="logo" href="#top"><b>AC</b>Aditi Chauhan</a>
+  <div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+  <a class="btn main" href="Aditi_Chauhan_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+</nav></div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1>Aditi Chauhan</h1>
+    <p class="role">I build AI agents that hold up in the real world: <em>voice agents</em> that speak five Indian languages, and <em>defences</em> for agents that remember.</p>
+    <p class="meta">Final-year Computer Science student at Siddaganga Institute of Technology (CGPA 9.0) and former Software Engineering Intern at HSBC Technology. I measure my agents with evals, not just demos.</p>
+    <div class="cta">
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn" href="Aditi_Chauhan_Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+      <a class="btn" href="https://github.com/its-aditi16" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+  <figure class="call" aria-label="Example call from Vilasa, my multilingual voice agent" style="margin:0">
+    <div class="top"><b>Vilasa · delivery address call</b><span class="live"><i></i>live</span></div>
+    <div class="wave" aria-hidden="true"></div>
+    <div class="bub"><small>Vilasa</small>Which village are you in, and what's near your house?</div>
+    <div class="bub me"><small>Customer</small>near temple, kyatsandra, tumkur · PIN 572101</div>
+    <div class="langs"><span class="on">Kannada</span><span>Hindi</span><span>English</span><span>Tamil</span><span>Telugu</span><span>Kanglish</span></div>
+    <div class="addr">
+      <small>Address card sent to the rider</small>
+      <p>Kyathsandra, Tumakuru taluk</p>
+      <p class="fix">PIN corrected 572101 → 572104</p>
+      <p>Behind Anjaneya temple · House no. 23, blue house</p>
+    </div>
+    <figcaption class="cap">Example from the Vilasa project README.</figcaption>
+  </figure>
+</div>
+
+<div class="figs">
+  <div><b>9.0</b><span>CGPA, B.E. Computer Science</span></div>
+  <div><b>57.5→90%</b><span>village names spelled right after keyword biasing</span></div>
+  <div><b>91% / 0%</b><span>attacks caught / false alarms in MemoryGuard's eval</span></div>
+  <div><b>Top 10</b><span>finish in 3 hackathons</span></div>
+</div>
+
+<section id="about"><div class="wrap two">
+  <div>
+    <h2>About me</h2>
+    <p class="lead">I like taking a loosely defined problem all the way to a working agent, then proving it works.</p>
+    <p>At HSBC I turned manual release and reporting steps into automation for DevOps and release-management teams. On my own, I build voice agents for rural India, guardrails for agents with long-term memory, and tools that explain why a system failed. I also lead app development for the IEEE Student Branch at SIT.</p>
+    <div class="edu">
+      <div><b>Siddaganga Institute of Technology, Tumkur</b><span>B.E. Computer Science · 2023–2027 · CGPA 9.0</span></div>
+      <div><b>Sri Saptagiri PU College</b><span>Class XII (Science) · 95.6%</span></div>
+      <div><b>Podar International School</b><span>Class X · 97.6%</span></div>
+    </div>
+  </div>
+  <div class="job">
+    <div class="head"><h3>HSBC Technology · Software Engineering Intern</h3><span>Hyderabad · Summer 2026</span></div>
+    <ul class="dots">
+      <li>Owned a speech-to-text feature for an internal chatbot. When security policy blocked Microsoft Speech Services, I redesigned it around browser microphone capture and an internal AI API.</li>
+      <li>Built a multi-tier Power Platform app (Power Apps UI, Power Automate logic, Dataverse data layer) that unified several manual pre-production-to-production deployment workflows into one flow.</li>
+      <li>Worked with DevOps, release-management and change-management teams to turn loosely defined manual steps into clear requirements, then automated release sign-off emails from change-request and Jira data.</li>
+      <li>Automated team-wise project reporting with Azure DevOps into one consolidated Excel report grouped by team.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="voice" aria-pressed="false">Voice AI</button>
+    <button type="button" data-f="security" aria-pressed="false">AI security</button>
+    <button type="button" data-f="agents" aria-pressed="false">Agents</button>
+    <button type="button" data-f="ml" aria-pressed="false">ML and research</button>
+  </div>
+  <div class="grid" id="grid">
+    <article class="card big" data-t="voice agents">
+      <div class="tag">Voice AI · Gnani's Great Indian AI Internship Challenge</div>
+      <h3>Vilasa: a multilingual voice agent for rural delivery addresses</h3>
+      <p>When a rider can't find a house, Vilasa calls the customer, asks three short questions (village, landmark, house) in their own language, reads the answer back and sends the rider an address card with a Maps link. It switches language mid-call, matches village names across scripts with phonetic fuzzy search and corrects wrong PIN codes.</p>
+      <div class="result">Eval of 240 speech-to-text calls across 6 language settings and clean, phone and noisy audio: village names spelled right rose from 57.5% to 90%, the right village was found 95% of the time, and wrong-language replies fell from 3 to 1 in 240.</div>
+      <div class="stack"><span>Python</span><span>FastAPI</span><span>Gnani Prisma (STT)</span><span>Gnani Timbre (TTS)</span><span>RapidFuzz</span><span>pytest</span></div>
+      <a class="go" href="https://github.com/its-aditi16/vilasa" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+    <article class="card" data-t="security agents">
+      <div class="tag">AI security · Hack With Bangalore 4.0, Google Startup Buildathon</div>
+      <h3>MemoryGuard</h3>
+      <p>Incident response for AI agents whose long-term memory gets poisoned (OWASP ASI06). It blocks payment, email and access-grant actions backed only by untrusted memory, traces each poisoned memory's blast radius through a lineage graph, and quarantines only the tainted memories.</p>
+      <div class="result">91% detection, 0% false positives, ~140 ms median scoring on a 32-sample hand-written eval (11 attacks across 8 types, 21 benign).</div>
+      <div class="stack"><span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>Sentence-Transformers</span><span>NetworkX</span><span>Hindsight</span></div>
+      <a class="go" href="https://github.com/its-aditi16/MemoryGaurd" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+    <article class="card" data-t="security agents">
+      <div class="tag">AI security · HackwithHyderabad 3.0</div>
+      <h3>Mayajaal</h3>
+      <p>A honeypot with memory that sits inside a web app, catches autonomous AI hacking agents, tests a fix on a throwaway copy of the app and blocks the attacker once a person approves. It remembers every attack, so a returning attacker with a new IP and identity is still recognised.</p>
+      <div class="result">In the demo, a disguised returning attacker was recognised both times (81%, then 100% behaviour match) with no normal users blocked.</div>
+      <div class="stack"><span>Python</span><span>FastAPI / Starlette</span><span>Hindsight memory</span><span>Groq</span><span>Docker</span></div>
+      <a class="go" href="https://github.com/its-aditi16/mayajaal" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+    <article class="card" data-t="agents">
+      <div class="tag">Agents</div>
+      <h3>Pixel Agents Office</h3>
+      <p>A pixel-art office that runs Claude Code, Codex, GitHub Copilot and Gemini agents side by side, each at a desk whose screen shows its live activity. Agents share a progress file, so when one runs out of usage the next takes over, and a guardrail blocks destructive commands.</p>
+      <div class="stack"><span>Claude Code</span><span>Codex</span><span>GitHub Copilot</span><span>Gemini</span></div>
+    </article>
+    <article class="card" data-t="agents ml">
+      <div class="tag">Agents · Explainable ML</div>
+      <h3>KAIROS Commander</h3>
+      <p>An agentic SRE assistant that investigates incidents across microservices, ranks the most likely root causes and explains each one with SHAP, mapping service dependencies as a graph. It keeps a human in the loop and never auto-fixes.</p>
+      <div class="stack"><span>Python</span><span>LangGraph</span><span>CrewAI</span><span>XGBoost</span><span>SHAP</span><span>NetworkX</span><span>FastAPI</span><span>D3.js</span></div>
+      <a class="go" href="https://github.com/its-aditi16/KAIROS-Commander" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+    <article class="card" data-t="voice agents">
+      <div class="tag">Voice AI</div>
+      <h3>SmartMail</h3>
+      <p>A voice-controlled email assistant. A LangChain agent turns spoken commands into Gmail search and management actions, with speech recognition and intent parsing running locally and Gmail access secured through OAuth2.</p>
+      <div class="stack"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>LangChain</span><span>Llama 3 (Ollama)</span><span>Faster-Whisper</span><span>Gmail API</span></div>
+      <a class="go" href="https://github.com/its-aditi16/smartmail" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+    <article class="card" data-t="ml security">
+      <div class="tag">NLP · Explainable AI</div>
+      <h3>SafeSpeak</h3>
+      <p>Spanish hate-speech detection for human moderators, trained only on Spanish data. Compares a TF-IDF baseline with a fine-tuned Spanish transformer (BETO), explains every prediction with LIME and runs in a Streamlit dashboard.</p>
+      <div class="result">Macro-F1 0.756 for BETO against 0.712 for the baseline on the HatEval 2019 Spanish test set (1,549 texts).</div>
+      <div class="stack"><span>Python</span><span>Transformers (BETO)</span><span>scikit-learn</span><span>LIME</span><span>Streamlit</span></div>
+      <a class="go" href="https://github.com/its-aditi16/SafeSpeak" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+    <article class="card" data-t="agents ml">
+      <div class="tag">Agents · Team project</div>
+      <h3>LearnMate AI</h3>
+      <p>A study companion that learns from a student's own notes and answers: it finds weak topics, teaches them in the student's preferred style, quizzes, grades and adapts. Notes are retrieved with BM25 and every lesson cites the passages it used.</p>
+      <div class="stack"><span>Python</span><span>Streamlit</span><span>RAG (BM25)</span><span>Qwen 2.5 (Ollama)</span></div>
+      <a class="go" href="https://github.com/its-aditi16/LearnMate-AI" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+    <article class="card" data-t="ml">
+      <div class="tag">Research</div>
+      <h3>Quantum circuit optimization with transfer-based Q-learning</h3>
+      <p>Final-year research on using reinforcement learning to optimise quantum circuits. Paper in preparation, 2026.</p>
+      <div class="stack"><span>Reinforcement learning</span><span>Q-learning</span><span>Quantum computing</span></div>
+    </article>
+  </div>
+
+  <div class="more">
+    <h3>More things I've built</h3>
+    <div class="mini">
+      <a href="https://github.com/its-aditi16/CollabSphere" target="_blank" rel="noopener"><b>CollabSphere</b><span>Team project management with live chat and a task board. React, Node.js, Socket.io, MongoDB</span></a>
+      <a href="https://github.com/its-aditi16/smart-agri-dev" target="_blank" rel="noopener"><b>AgriChain</b><span>Multi-agent farming advice with on-chain records. Next.js, Prisma, Solidity</span></a>
+      <a href="https://github.com/its-aditi16/ai-botnet-attack-detection" target="_blank" rel="noopener"><b>IoT botnet detection</b><span>ML scoring API for smart-campus traffic on Azure Functions</span></a>
+      <a href="https://github.com/its-aditi16/VoiceBotDoctor" target="_blank" rel="noopener"><b>VoiceBot Doctor</b><span>Voice and image health assistant. LLaMA 3 Vision, Whisper, Gradio</span></a>
+      <a href="https://github.com/its-aditi16/smart-hostel" target="_blank" rel="noopener"><b>SmartHostel</b><span>PG and hostel management with rent tracking. Django</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>AI and agents</h3><p>LLM agents, LangGraph, CrewAI, LangChain, RAG, LLM evals, prompt engineering, prompt-injection defence, Claude Code, Codex, Gemini, Ollama</p></div>
+    <div><h3>Voice AI</h3><p>Call-flow design, multilingual and code-mixed prompting, speech-to-text keyword biasing, text-to-speech, language detection and switching, phonetic fuzzy matching</p></div>
+    <div><h3>Languages</h3><p>Python, Java, C++, C, JavaScript, TypeScript, SQL</p></div>
+    <div><h3>Backend and web</h3><p>FastAPI, Flask, Node.js, REST APIs, React, HTML, CSS</p></div>
+    <div><h3>Data and cloud</h3><p>PostgreSQL, MongoDB, SQLite, Dataverse, AWS (S3), Docker, Git, Azure DevOps (CI/CD), Linux, Jira, Postman</p></div>
+    <div><h3>Fundamentals</h3><p>Data structures and algorithms, object-oriented design, operating systems, DBMS, distributed and multi-tier systems, Agile</p></div>
+  </div>
+</div></section>
+
+<section id="achievements"><div class="wrap">
+  <h2>Achievements and leadership</h2>
+  <div class="wins">
+    <div class="win hot"><b>Top 10 × 3</b><span>Top 10 finish in 3 hackathons, out of 5 I've taken part in.</span></div>
+    <div class="win"><b>Hackathon builds</b><span>MemoryGuard at Hack With Bangalore 4.0 and the Google Startup Buildathon, Mayajaal at HackwithHyderabad 3.0, Vilasa for Gnani's Great Indian AI Internship Challenge.</span></div>
+    <div class="win"><b>App Development Lead</b><span>IEEE Student Branch, Siddaganga Institute of Technology.</span></div>
+    <div class="win"><b>Research</b><span>Quantum circuit optimization with transfer-based Q-learning, paper in preparation (2026).</span></div>
+    <div class="win"><b>Certifications</b><span>Responsible AI and AI Foundation (HSBC) · Secure Code Warrior: Python White Belt · Power Apps White Belt</span></div>
+  </div>
+</div></section>
+</main>
+
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Let's build something</h2>
+  <p class="lead">I'd love to hear about work in AI agents, voice AI or backend engineering. I'm based in Karnataka, near Bengaluru.</p>
+  <div class="cta">
+    <a class="btn main" href="mailto:aditi.chauhan1605@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/aditi-chauhan-1605a6293" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://github.com/its-aditi16" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="Aditi_Chauhan_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+  </div>
+  <p class="plain">aditi.chauhan1605@gmail.com</p>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Aditi Chauhan</span><span>Tumkur · Bengaluru, India</span></div></footer>
+
+<script>
+{
+  const w = document.querySelector('.wave');
+  w.innerHTML = Array.from({length: 28}, (_, i) => `<span style="animation-delay:${(i * 37 % 100) / 100}s"></span>`).join('');
+  const btns = document.querySelectorAll('.filters button');
+  const cards = document.querySelectorAll('#grid .card');
+  btns.forEach(b => b.addEventListener('click', () => {
+    const f = b.dataset.f;
+    btns.forEach(x => x.setAttribute('aria-pressed', x === b));
+    cards.forEach(c => { c.hidden = f !== 'all' && !c.dataset.t.split(' ').includes(f); });
+  }));
+}
+</script>
+</body>
+</html>
