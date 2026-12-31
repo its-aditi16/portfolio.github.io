@@ -158,21 +158,15 @@ nav{gap:clamp(14px,2vw,28px)}@media(max-width:900px){nav .sec{display:none}}
 .cap{z-index:2;text-shadow:0 2px 16px #051419}.veil{z-index:3}.about{z-index:4}.white{z-index:5}
 #about{position:absolute;top:calc(var(--pin)*1.5)}
 .veil{position:absolute;inset:0;background:#061a20;opacity:0;pointer-events:none}
-.about{position:absolute;left:50%;top:50%;width:min(94vw,900px);opacity:0;transform:translate(-50%,-50%);background:#fff;color:#0d2027;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px #03121799}
-.about .bar{background:#e3eaeb;padding:9px 20px;font-size:14px;font-weight:500;color:#40545b}
-.about .txt{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:20px 40px;padding:clamp(18px,3vw,38px) clamp(18px,3.2vw,42px)}
-.about h2{font-size:clamp(25px,3vw,38px)}
-.about p{margin-top:12px;font-size:clamp(15px,1.25vw,17px);line-height:1.5}
-.about .first{font-size:clamp(16.5px,1.5vw,20px);line-height:1.42;font-weight:500}
-.about h3{font-size:17px;padding-top:6px}
-.about ul{list-style:none;margin:8px 0 0;padding:0;font-size:15px;line-height:1.35}
-.about li{padding:10px 0;border-top:1px solid #d5dddf}
-@media(max-width:680px){.about .txt{grid-template-columns:minmax(0,1fr);gap:14px}.about ul{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.about li{padding:7px 0;font-size:14px}.about p{margin-top:9px}}
+.about{position:absolute;left:50%;top:50%;width:min(92vw,860px);opacity:0;transform:translate(-50%,-50%);color:#fff;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px #03121799;padding:clamp(30px,5vw,68px) clamp(24px,5vw,72px);background:linear-gradient(115deg,#0b3440,#17636f 28%,#3a4a63 52%,#8f3040 74%,#c03a22) 0 50%/170% 100%;animation:tide 14s ease-in-out infinite alternate}
+@keyframes tide{to{background-position:100% 50%}}
+.about h2{font-size:clamp(30px,4vw,50px)}
+.about p{margin-top:clamp(14px,1.8vw,24px);font-size:clamp(18px,1.95vw,25px);line-height:1.5;font-weight:500;text-wrap:pretty}
 .view i{position:absolute;inset:0;background:linear-gradient(115deg,#ffffff1c,#fff0 38%);pointer-events:none}
 .base{top:0;height:66em;transform-origin:50% 0;transform:rotateX(90deg);border-radius:.8em .8em 2.4em 2.4em;background:linear-gradient(#aab7bb,#dbe2e4 60%,#c3cdd0)}
 .white{position:absolute;inset:0;background:var(--bg);opacity:0;pointer-events:none}
 #projects{position:relative;z-index:1;margin-top:calc((100svh - 64px)*-.74);background:linear-gradient(var(--bg) 0 0) no-repeat 0 calc((100svh - 64px)*.74);border-radius:0 0 clamp(28px,5vw,64px) clamp(28px,5vw,64px)}
-@media(prefers-reduced-motion:reduce){#projects{background-position:0 0}.desk{height:auto;padding-top:40px}.pin{position:relative;top:0}.about{position:static;margin:0 auto;opacity:1!important;transform:none!important}#about{top:0}#projects{margin-top:0}}
+@media(prefers-reduced-motion:reduce){#projects{background-position:0 0}.desk{height:auto;padding-top:40px}.pin{position:relative;top:0}.about{position:static;margin:0 auto;animation:none;opacity:1!important;transform:none!important}#about{top:0}#projects{margin-top:0}}
 </style>
 <section class="desk" id="desk" aria-label="About me, and screens from three of my apps">
   <span id="about"></span>
@@ -193,19 +187,8 @@ nav{gap:clamp(14px,2vw,28px)}@media(max-width:900px){nav .sec{display:none}}
     <canvas id="room" aria-hidden="true"></canvas>
     <div class="veil" id="veil"></div>
     <article class="about" id="me">
-      <div class="bar">About me</div>
-      <div class="txt">
-        <div>
-          <h2>Curious by nature, rigorous in practice</h2>
-          <p class="first">I am a final-year computer science student who engineers intelligent systems: voice agents for regional languages, safeguards for agent memory, and tools that can account for their own reasoning.</p>
-          <p>At HSBC Technology, I learned to deliver within enterprise constraints, redesigning a speech feature around security policy and automating release sign-offs across three teams.</p>
-          <p>I am drawn to unfamiliar territory. I explore a new field by building in it, measuring the outcome candidly and refining until it holds up. I am eager to bring that appetite for discovery to teams working on consequential problems.</p>
-        </div>
-        <div>
-          <h3>What I'm exploring</h3>
-          <ul><li>Multilingual voice AI</li><li>Security for AI agents</li><li>Explainable machine learning</li><li>Quantum circuit optimization</li></ul>
-        </div>
-      </div>
+      <h2>About me</h2>
+      <p>I’m a developer driven by intellectual curiosity, technical ambition, and an entrepreneurial mindset. I gravitate toward unexplored problems, pursue depth in what I learn, and challenge myself to build beyond my current capabilities.</p>
     </article>
     <div class="white" id="white"></div>
   </div>
